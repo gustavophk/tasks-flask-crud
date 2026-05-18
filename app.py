@@ -1,4 +1,4 @@
-from flask import Flask
+from app import Flask
 
 #criar aplicação
 #__name__ == "__main__"
